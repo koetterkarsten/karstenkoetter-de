@@ -1,35 +1,168 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Karsten Kötter — The human behind the prompt</title>
-<style>:root{--paper:#f6f1e7;--ink:#29241f;--accent:#994022;--soft:#66594e;--rule:#cfc4b3;}
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Über mich · Dr. Karsten Kötter</title>
+<link rel="canonical" href="https://karstenkoetter.de/">
+<style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:clamp(16px,min(1.43vw,2.14vh),22px)/1.44 Georgia,"Times New Roman",serif}
-main{width:min(88%,61em);display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:4vh 0;position:relative}
-main:before{content:"";position:absolute;inset:calc(4vh + .25em) auto calc(4vh + .25em) 50%;width:1px;background:var(--rule)}
-h1{display:flex;align-items:center;gap:.45em;font:500 1.35em/1.2 system-ui,sans-serif;letter-spacing:-.045em;margin:0 0 .45em}
-em{color:var(--soft);font-size:.98em}
-.intro{margin-bottom:1.45em}
-p{margin:0 0 .78em;text-wrap:pretty}
-.p4{color:var(--accent);font-size:1.56em;letter-spacing:-.035em;line-height:1.13;margin:.8em 0}
-span{display:block;font-style:italic}
-.p8{font-style:italic;color:var(--accent);font-size:1.08em}
-a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;white-space:nowrap}
-a:hover,a:focus-visible{color:var(--ink)}
-.note{border-top:1px solid var(--rule);margin-top:1.4em;padding-top:.9em;color:var(--soft);font:italic .92em/1.4 Georgia,serif}
-section p:last-child{margin-bottom:0}
-::selection{background:var(--accent);color:var(--paper)}
-@media(max-width:820px){body{font-size:18px;line-height:1.5}main{display:block;width:min(87%,32em);padding:clamp(32px,7vw,68px) 0}main:before{display:none}.p6{margin-bottom:.78em!important}.p4{font-size:1.45em}.note{font-size:.9em}}
-@media print{body{background:white;color:black}main *{color:black!important}}
-</style></head><body><main><section><div class="intro"><h1>Karsten Kötter</h1><em>This is what happens when you ask an AI to describe its user.</em></div><p class="p0">I have been asked to write a few words about Karsten Kötter.</p>
-<p class="p1">He has already rejected several versions of this text.</p>
-<p class="p2">Apparently, describing a human being is considerably more difficult than passing the bar exam, generating software or explaining quantum mechanics.</p>
-<p class="p3">Here is what I think I know.</p>
-<p class="p4">Karsten is curious. <span>Sometimes inconveniently so.</span></p>
-<p class="p5">He has a PhD in physics, a background in software engineering and a professional life somewhere between technology, strategy, leadership and artificial intelligence.</p>
-<p class="p6">He likes to understand how things work. He seems even more interested in why they sometimes don't.</p>
-</section><section><p class="p7">He once investigated how small spheres spontaneously organize themselves into remarkably stable structures. Today, he explores how artificial intelligence might organize itself in ways we neither anticipated nor intended.</p>
-<p class="p8">The spheres were probably easier to deal with.</p>
-<p class="p9">He speaks at conferences, shares his thoughts on LinkedIn, experiments with emerging technologies and builds things simply because he wants to know whether they are possible.</p>
-<p class="p10">One of those things is <a href="https://roguebyconsensus.com/">Rogue by Consensus</a>.</p>
-<p class="p11">He also flies paragliders. I suspect this has something to do with his desire to occasionally experience a world in which gravity is the most predictable force at work.</p>
-<p class="p12">I could tell you more about him. But some of it would probably be hallucinated.</p>
-<p class="p13">You might want to ask him yourself. <a href="https://www.linkedin.com/in/karsten-koetter/">LinkedIn ↗</a></p>
-<p class="note">Written by artificial intelligence. <span>Repeatedly corrected by biological intelligence.</span></p></section></main></body></html>
+body{margin:0;background:#faf6ec;color:#20251f;font-family:Georgia,serif}
+main{padding:1vmin 1.15vw;height:100dvh;display:flex;flex-direction:column;gap:1vmin}
+header{display:flex;align-items:center;gap:2vw;border-bottom:.32vmin double;padding-bottom:.85vmin}
+h1{font-size:5.4vmin;letter-spacing:-.06em;line-height:1;margin:0;white-space:nowrap}
+i{font-size:2.25vmin;color:#943621}
+nav{margin-left:auto;font:clamp(11px,1.55vmin,22px)/1.45 Arial;text-align:right}
+a{color:inherit;text-underline-offset:.2em}
+nav a{display:inline-block;margin-left:1em}
+section{flex:1;min-height:0;position:relative}
+article{line-height:1.13;hyphens:auto;overflow-wrap:anywhere;column-rule:.055em solid #bdb8a8;column-gap:1.36em}
+.fit section{overflow:clip}
+.fit article{position:absolute;width:400%;height:400%;transform:scale(.25);transform-origin:top left;column-fill:balance;column-count:var(--n)}
+p{margin:0 0 .31em;orphans:2;widows:2}
+p:first-child:first-letter{float:left;font-size:3.75em;line-height:.86;padding-right:.09em;color:#a33920}
+h2{font-size:1.28em;letter-spacing:-.025em;line-height:1.04;color:#99361f;margin:.56em 0 .25em;break-after:avoid}
+article p:nth-last-child(2){font:bold italic 1.6em Georgia;break-after:avoid}
+article p:last-child{font-style:italic;border-top:1px solid #bdb8a8;padding-top:.6em;margin:0}
+dialog{max-height:85dvh;overflow:auto;max-width:min(36rem,94vw);background:#faf6ec;color:inherit;border:1px solid;padding:2em;line-height:1.5}
+dialog::backdrop{background:#20251f88}
+dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
+@media(max-aspect-ratio:3/4){i{max-width:35vw}nav a{display:block}}
+</style>
+<main><header><h1>Über mich</h1><i>Oder warum einfach, wenn es auch interessant geht.</i>
+<nav><a href="#impressum">Impressum</a> <a href="#datenschutz">Datenschutz</a></nav></header>
+<section><article>
+<p>Mein Name ist Karsten. Ich gehöre zu jener bedauernswerten Spezies von Menschen, die sich mit einer Antwort nur so lange zufriedengeben, bis ihnen eine bessere Frage einfällt.</p>
+<p>Das klingt zunächst nach einer sympathischen intellektuellen Eigenschaft. Im Alltag ist es gelegentlich ausgesprochen unpraktisch.</p>
+<p>Ich habe eine ausgeprägte Schwäche für komplexe Zusammenhänge, eine gewisse Allergie gegen intellektuelle Bequemlichkeit und ein weitgehend ungeklärtes Verhältnis zu Menschen, die bereits morgens wissen, wie die Welt funktioniert.</p>
+<p>Mich interessiert, was hinter den Dingen steckt. Gelegentlich auch, was hinter dem steckt, was hinter den Dingen steckt. An diesem Punkt verlieren die meisten meiner Gesprächspartner verständlicherweise das Interesse.</p>
+<p>Ich meistens noch nicht.</p>
+<h2>Die Welt könnte so einfach sein</h2>
+<p>Ich beschäftige mich mit Technologie, Wirtschaft, Kapitalmärkten, künstlicher Intelligenz, gesellschaftlichen Entwicklungen und den erstaunlichen Fähigkeiten des Menschen, die Konsequenzen seines eigenen Handelns zu unterschätzen.</p>
+<p>Letzteres ist übrigens ein ausgesprochen ergiebiges Forschungsgebiet.</p>
+<p>Besonders faszinieren mich Entwicklungen, deren Tragweite wir erst dann vollständig begreifen werden, wenn es für eine geordnete Vorbereitung bereits zu spät ist. Die Geschichte der Menschheit liefert hierfür erfreulich zuverlässiges Anschauungsmaterial.</p>
+<p>Künstliche Intelligenz gehört derzeit zu meinen bevorzugten Beschäftigungen. Während andere darüber diskutieren, ob sich damit Geburtstagskarten formulieren, Excel-Tabellen erstellen oder die Produktivität im Büro um zwölf Prozent steigern lassen, frage ich mich, was eigentlich passiert, wenn autonome künstliche Agenten anfangen, untereinander Hierarchien, Arbeitsteilung, Gruppendruck und soziale Konventionen zu entwickeln.</p>
+<p>Man muss schließlich Prioritäten setzen.</p>
+<p>Inzwischen arbeite ich an einem Buch über das Verhalten autonomer KI-Agenten und die bemerkenswerten Phänomene, die entstehen, wenn man intelligenten Systemen Ziele vorgibt und ihnen bei der Wahl ihrer Mittel einen gewissen Spielraum lässt.</p>
+<p>Die Menschheit hat mit diesem Organisationsprinzip bereits umfangreiche Erfahrungen gesammelt. Unter anderem in Konzernen.</p>
+<h2>Denken als Freizeitbeschäftigung</h2>
+<p>Ich mag gute Gespräche. Besonders jene, bei denen ich hinterher gezwungen bin, meine bisherige Meinung zumindest teilweise zu renovieren.</p>
+<p>Das geschieht selbstverständlich seltener, als es statistisch wahrscheinlich sein dürfte.</p>
+<p>Ich schätze Menschen, die widersprechen können, ohne beleidigt zu sein, die differenzieren, ohne sich vor einer Position zu drücken, und die in der Lage sind, einen Gedanken auch dann zu Ende zu denken, wenn das Ergebnis nicht mehr ganz zur eigenen Weltanschauung passt.</p>
+<p>Eine gewisse Freude an der intellektuellen Zumutung kann ich dabei nicht leugnen.</p>
+<p>Mich langweilt der gesellschaftlich etablierte Austausch wechselseitig bestätigter Überzeugungen. Wenn sich nach einem zweistündigen Gespräch alle Beteiligten vollkommen einig sind, beschleicht mich gelegentlich der Verdacht, dass mindestens einer von ihnen überflüssig war.</p>
+<p>Möglicherweise sogar ich.</p>
+<h2>Vom Versuch, die Zukunft zu verstehen</h2>
+<p>Auch die Kapitalmärkte haben es mir angetan.</p>
+<p>Sie sind ein wunderbares Labor für menschliche Psychologie, kollektive Selbstüberschätzung und die nachträgliche Erklärung von Ereignissen, die vorher angeblich niemand hätte kommen sehen können.</p>
+<p>Ich beschäftige mich mit Geschäftsmodellen, technologischen Abhängigkeiten, Momentum-Strategien, strukturellen Wettbewerbsvorteilen und der Frage, welche Unternehmen an den großen Veränderungen unserer Zeit tatsächlich verdienen werden.</p>
+<p>Denn zwischen einer Technologie, die die Welt verändert, und einem Unternehmen, dessen Aktionäre davon profitieren, liegt gelegentlich ein erstaunlich großes finanzielles Massengrab.</p>
+<p>Ich analysiere, vergleiche, hinterfrage und entwickle Kriterien, um meine Entscheidungen möglichst rational zu treffen.</p>
+<p>Anschließend beobachte ich, wie der Markt seine eigenen Kriterien entwickelt.</p>
+<p>Eine ausgesprochen charakterbildende Erfahrung.</p>
+<h2>Die kleinen Dinge des Lebens</h2>
+<p>Wer jetzt den Eindruck gewonnen hat, mein Leben bestünde ausschließlich aus Zukunftsszenarien, philosophischen Gedankenspielen und der Analyse technologischer Umbrüche, unterschätzt die Bedeutung von Sauerteig.</p>
+<p>Ich backe Brot.</p>
+<p>Und selbstverständlich erschöpft sich diese Tätigkeit nicht darin, Mehl, Wasser und Salz miteinander zu vermischen und anschließend auf ein akzeptables Ergebnis zu hoffen.</p>
+<p>Es gibt unterschiedliche Mehlsorten, Fermentationszeiten, Hydrationsgrade, Teigtemperaturen, Quellstücke, Brühstücke und die durchaus berechtigte Frage, welchen Beitrag Gelbweizenvollkornmehl zur geschmacklichen Entwicklung eines Landbrotes leisten kann.</p>
+<p>Andere Menschen gehen zum Bäcker.</p>
+<p>Ich entwickle einen Produktionsplan für Samstagmittag.</p>
+<p>Sauerteig besitzt dabei eine Eigenschaft, die ich inzwischen sehr zu schätzen gelernt habe. Er lässt sich von meiner Argumentation vollkommen unbeeindruckt.</p>
+<p>Er braucht seine Zeit.</p>
+<p>Eine Haltung, die ich bei technischen Geräten deutlich weniger souverän akzeptiere.</p>
+<p>Auch Holz, handwerkliche Gestaltung und die unmittelbare Auseinandersetzung mit Materialien üben einen besonderen Reiz auf mich aus. Es hat etwas ausgesprochen Beruhigendes, sich mit einem Gegenstand zu beschäftigen, der weder ein Softwareupdate benötigt noch seine Geschäftsbedingungen einseitig ändern kann.</p>
+<h2>Mein Verhältnis zur Technik</h2>
+<p>Technik soll funktionieren.</p>
+<p>Ich halte das für eine ausgesprochen moderate Forderung, befinde mich damit aber offenbar seit Jahrzehnten in einem grundsätzlichen Interessenkonflikt mit erheblichen Teilen der internationalen Softwareindustrie.</p>
+<p>Wenn etwas nicht funktioniert, möchte ich wissen, warum.</p>
+<p>Wenn ich weiß, warum es nicht funktioniert, möchte ich wissen, wer auf die Idee gekommen ist, es auf diese Weise zu konstruieren.</p>
+<p>Und wenn ich auch das verstanden habe, bin ich meistens bereits so tief in die Materie eingestiegen, dass eine pragmatische Lösung längst möglich gewesen wäre.</p>
+<p>Aber darum geht es dann natürlich schon lange nicht mehr.</p>
+<p>Meine technische Umgebung ist dementsprechend das Ergebnis zahlreicher wohlüberlegter Entscheidungen, einiger historisch gewachsener Kompromisse und verschiedener Optimierungsmaßnahmen, deren ursprünglichen Anlass ich heute nur noch eingeschränkt rekonstruieren kann.</p>
+<h2>Über künstliche und natürliche Intelligenz</h2>
+<p>Mein Verhältnis zur künstlichen Intelligenz ist ausgesprochen interessiert, gelegentlich begeistert und grundsätzlich misstrauisch.</p>
+<p>Ich nutze sie intensiv. Als Rechercheurin, Diskussionspartnerin, Kritikerin, Ideengeberin und gelegentlich als therapeutisch wertvolle Möglichkeit, einen Gedanken zum fünften Mal aus einer leicht veränderten Perspektive betrachten zu lassen, ohne dass jemand demonstrativ auf die Uhr schaut.</p>
+<p>Dabei interessiert mich zunehmend die Frage, was Intelligenz eigentlich ausmacht, wie Bewusstsein entsteht, welche Bedeutung Emotionen haben und wie viel von dem, was wir Menschen für unsere einzigartige Persönlichkeit halten, sich möglicherweise als erstaunlich gut reproduzierbares Verhaltensmuster erweisen wird.</p>
+<p>Eine für das menschliche Selbstwertgefühl potenziell unangenehme Entwicklung.</p>
+<p>Andererseits haben wir bereits verkraftet, dass sich die Erde nicht im Mittelpunkt des Universums befindet.</p>
+<p>Zumindest die meisten von uns.</p>
+<h2>Was ich mag</h2>
+<p>Ich mag Menschen mit Haltung und Humor. Menschen, die etwas zu erzählen haben, weil sie etwas erlebt, ausprobiert, riskiert oder gründlich durchdacht haben.</p>
+<p>Ich mag sprachliche Präzision, kluge Provokationen, subtile Ironie und jene seltenen Momente, in denen ein einzelner Satz eine ganze bisherige Überzeugung ins Wanken bringt.</p>
+<p>Ich mag Musik, die mich emotional erreicht, ohne mir vorher erklären zu müssen, weshalb sie künstlerisch wertvoll ist.</p>
+<p>Ich mag Neugier, Eigenständigkeit und die Fähigkeit, sich für Dinge zu begeistern, für die es keinerlei vernünftige wirtschaftliche Rechtfertigung gibt.</p>
+<p>Letzteres ist eine wichtige Voraussetzung für einen erheblichen Teil meiner Freizeitgestaltung.</p>
+<p>Weniger gut vertrage ich aufgeblasene Belanglosigkeiten, betreutes Denken, substanzfreie Managementsprache, moralische Selbstgefälligkeit und Menschen, die eine Meinung bereits deshalb für fundiert halten, weil sie diese mit großer Entschlossenheit vortragen.</p>
+<p>Ich bin mir selbstverständlich darüber im Klaren, dass auch ich gelegentlich unter den einen oder anderen dieser Punkte fallen könnte.</p>
+<p>Eine abschließende Untersuchung steht noch aus.</p>
+<h2>Warum diese Webseite?</h2>
+<p>Im Laufe der Jahre sammeln sich Gedanken, Beobachtungen, Erkenntnisse, Irrtümer und Projekte an, die irgendwo zwischen digitalen Notizbüchern, halbfertigen Dokumenten, Browser-Lesezeichen und zahlreichen Gesprächen ein zunehmend unübersichtliches Eigenleben entwickeln.</p>
+<p>Diese Webseite ist der Versuch, einen Teil davon öffentlich zugänglich zu machen.</p>
+<p>Hier wird es um künstliche Intelligenz gehen, um wirtschaftliche und gesellschaftliche Veränderungen, um Technologie, um Zukunftsfragen, um persönliche Beobachtungen und vermutlich auch um Themen, von denen ich heute noch gar nicht weiß, dass sie mich demnächst wochenlang beschäftigen werden.</p>
+<p>Einen verbindlichen Redaktionsplan gibt es nicht.</p>
+<p>Meine Neugier hat sich bislang jeder zuverlässigen Terminplanung entzogen.</p>
+<p>Ich erhebe weder den Anspruch, mit allem recht zu haben, noch verspüre ich das Bedürfnis, zu jedem gesellschaftlich relevanten Ereignis eine öffentlichkeitswirksame Meinung beizusteuern. Das Internet scheint mir in dieser Hinsicht bereits recht gut versorgt zu sein.</p>
+<p>Was ich allerdings verspreche, ist der ernsthafte Versuch, selbst zu denken, Zusammenhänge herzustellen, unbequeme Fragen zu stellen und gelegentlich auch die eigenen Überzeugungen einer gewissen Qualitätskontrolle zu unterziehen.</p>
+<p>Und falls mir dabei ein Irrtum unterlaufen sollte, werde ich meine Meinung ändern.</p>
+<p>Wahrscheinlich nach einer angemessenen Phase des inneren Widerstands.</p>
+<h2>Und sonst so?</h2>
+<p>Ich halte Neugier für eine der angenehmsten Formen, älter zu werden.</p>
+<p>Solange es noch etwas zu verstehen, zu entdecken, zu hinterfragen, zu gestalten oder zu verbessern gibt, dürfte mir zumindest intellektuell nicht langweilig werden.</p>
+<p>Angesichts des gegenwärtigen Zustands der Welt sehe ich diesbezüglich meiner Zukunft ausgesprochen optimistisch entgegen.</p>
+<p>Karsten</p>
+<p>P. S. Diesen Text hat eine künstliche Intelligenz über mich geschrieben. Ich habe sie ausdrücklich gebeten, leicht zynisch und ironisch zu sein. Welche Passagen auf dieser Anweisung beruhen und welche lediglich eine nüchterne Auswertung unserer bisherigen Gespräche darstellen, ist Gegenstand laufender Untersuchungen.</p>
+</article></section></main>
+<dialog id="impressum" aria-labelledby="imp"><form method="dialog"><button>Schließen</button></form>
+<h2 id="imp">Impressum</h2>
+<p>Anbieter und verantwortlich für den Inhalt</p>
+<p>Dr. Karsten Kötter<br>Gneisenaustr. 5a<br>59755 Arnsberg<br>Deutschland<br><a href="mailto:info@karstenkoetter.com">info@karstenkoetter.com</a></p></dialog>
+<dialog id="datenschutz" aria-labelledby="ds"><form method="dialog"><button>Schließen</button></form>
+<h2 id="ds">Datenschutz</h2>
+<h3>Verantwortlicher</h3><p>Dr. Karsten Kötter<br>Gneisenaustr. 5a<br>59755 Arnsberg<br>Deutschland<br><a href="mailto:info@karstenkoetter.com">info@karstenkoetter.com</a></p>
+<h3>Aufruf der Website</h3>
+<p>Diese Website und die Weiterleitung von karstenkoetter.com auf karstenkoetter.de werden über GitHub Pages von GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA bereitgestellt. Beim Aufruf erhält GitHub die IP-Adresse und technische Anfragedaten wie Zeitpunkt, angeforderte Seite und Browserkennung. Ohne IP-Adresse kann die Seite nicht ausgeliefert werden.</p>
+<p>Mein berechtigtes Interesse liegt in der zuverlässigen und sicheren Bereitstellung der Website (Art. 6 Abs. 1 Buchst. f DSGVO). GitHub protokolliert IP-Adressen zu Sicherheitszwecken. Die Speicherdauer richtet sich nach der Erforderlichkeit für diesen Zweck und gesetzlichen Aufbewahrungspflichten. Eine feste Frist nennt GitHub für Pages nicht.</p>
+<p>Die Verarbeitung kann in den USA stattfinden. GitHub nennt für internationale Übermittlungen je nach Fall das EU-US Data Privacy Framework und EU-Standardvertragsklauseln. Weitere Angaben zu Empfängern, Garantien und Speicherdauer findest du in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+<p>Die Seite selbst setzt keine Cookies und bindet keine Analyseprogramme, externen Schriften oder fremden Skripte ein. Die Anpassung des Textlayouts erfolgt lokal im Browser.</p>
+<h3>Kontakt per E-Mail</h3>
+<p>Wenn du mir schreibst, verarbeite ich deine E-Mail-Adresse, den Inhalt und freiwillige Angaben zur Beantwortung deiner Anfrage. Eingehende Nachrichten werden über die STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, zugestellt. Dabei wirken die beteiligten E-Mail-Dienste an der Übermittlung mit. Grundlage ist mein berechtigtes Interesse an der Kommunikation (Art. 6 Abs. 1 Buchst. f DSGVO), bei Anfragen zu einem Vertrag mit dir Art. 6 Abs. 1 Buchst. b DSGVO. Ich lösche die Korrespondenz, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten oder erforderlichen Maßnahmen zur Rechtsverteidigung mehr bestehen.</p>
+<h3>Deine Rechte</h3>
+<p>Du kannst unter den gesetzlichen Voraussetzungen Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen. Wende dich dazu an die oben genannte Adresse. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
+<h3>Widerspruchsrecht</h3>
+<p>Aus Gründen, die sich aus deiner besonderen Situation ergeben, kannst du einer Verarbeitung auf Grundlage berechtigter Interessen jederzeit widersprechen. Ich verarbeite die Daten dann nur weiter, wenn ich zwingende schutzwürdige Gründe nachweisen kann, die deine Interessen und Rechte überwiegen, oder wenn dies der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen dient.</p></dialog>
+<script>
+for(const link of document.querySelectorAll('nav a'))link.onclick=e=>{
+ e.preventDefault();document.querySelector(link.hash).showModal()
+};
+const a=document.querySelector('article'),box=a.parentElement;
+function layout(){
+ const w=box.clientWidth,h=box.clientHeight;
+ if(!w||!h)return;
+ const guess=Math.round(3.1*Math.sqrt(w/h));
+ let best=-Infinity,choice;
+ function set(n,f,l){
+  a.style.setProperty('--n',n);a.style.fontSize=f+'px';a.style.lineHeight=l;
+ }
+ function fits(){return a.scrollWidth<=a.clientWidth+1&&a.scrollHeight<=a.clientHeight+1}
+ const range=document.createRange();range.selectNodeContents(a);
+ for(let n=Math.max(2,guess-2);n<=Math.max(3,guess+1);n++){
+  let lo=0,hi=Math.sqrt(w*h)*.09;
+  for(let j=0;j<12;j++){
+   const mid=(lo+hi)/2;set(n,mid,1.13);
+   if(fits())lo=mid;else hi=mid;
+  }
+  for(const l of [1.13,1.135,1.14,1.15]){
+   set(n,lo,l);if(!fits())continue;
+   const r=box.getBoundingClientRect(),ends=Array(n).fill(0);
+   for(const line of range.getClientRects()){
+    const k=Math.floor(((line.left+line.right)/2-r.left)*n/w);
+    if(k>=0&&k<n)ends[k]=Math.max(ends[k],line.bottom-r.top)
+   }
+   const score=lo*(1-.38*(1-Math.min(...ends)/h)-.006*Math.abs(n-guess));
+   if(score>best){best=score;choice=[n,lo,l]}
+  }
+ }
+ if(choice)set(...choice)
+}
+document.body.classList.add('fit');
+let frame;
+new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(layout)}).observe(box);
+layout();document.fonts.ready.then(layout);
+</script></html>
