@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Über mich · Dr. Karsten Kötter</title>
+<link rel="alternate" hreflang="de" href="https://karstenkoetter.de/">
+<link rel="alternate" hreflang="en" href="https://karstenkoetter.de/en.html">
 <link rel="canonical" href="https://karstenkoetter.de/">
 <style>
 *{box-sizing:border-box}
@@ -25,9 +27,13 @@ dialog{max-height:85dvh;overflow:auto;max-width:min(36rem,94vw);background:#faf6
 dialog::backdrop{background:#20251f88}
 dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
 @media(max-aspect-ratio:3/4){i{max-width:35vw}nav a{display:block}}
+.languages{display:flex;align-items:center;font:bold clamp(12px,1.65vmin,24px) Arial;color:#943621}
+.languages a{text-decoration:none;padding:.55em .45em}
+.languages [aria-current]{text-decoration:underline;text-underline-offset:.32em}
+@media(max-width:610px){header{display:grid;grid-template-columns:1fr auto auto;gap:4px}header i{grid-row:2;grid-column:1/-1;max-width:none;font-size:3vmin}nav{font-size:11px}}
 </style>
 <main><header><h1>Über mich</h1><i>Oder warum einfach, wenn es auch interessant geht.</i>
-<nav><a href="#impressum">Impressum</a> <a href="#datenschutz">Datenschutz</a></nav></header>
+<nav><a href="#impressum">Impressum</a> <a href="#datenschutz">Datenschutz</a></nav><div class="languages"><a href="index.html" lang="de" aria-label="Deutsch" aria-current="page">DE</a> / <a href="en.html" lang="en" aria-label="English">EN</a></div></header>
 <section><article>
 <p>Mein Name ist Karsten. Ich gehöre zu jener bedauernswerten Spezies von Menschen, die sich mit einer Antwort nur so lange zufriedengeben, bis ihnen eine bessere Frage einfällt.</p>
 <p>Das klingt zunächst nach einer sympathischen intellektuellen Eigenschaft. Im Alltag ist es gelegentlich ausgesprochen unpraktisch.</p>
