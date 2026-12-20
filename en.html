@@ -21,8 +21,8 @@ article{line-height:1.13;hyphens:auto;overflow-wrap:anywhere;column-rule:.055em 
 p{margin:0 0 .31em;orphans:2;widows:2}
 p:first-child:first-letter{float:left;font-size:3.75em;line-height:.86;padding-right:.09em;color:#a33920}
 h2{font-size:1.28em;letter-spacing:-.025em;line-height:1.04;color:#99361f;margin:.56em 0 .25em;break-after:avoid}
-article p:nth-last-child(2){font:bold italic 1.6em Georgia;break-after:avoid}
-article p:last-child{font-style:italic;border-top:1px solid #bdb8a8;padding-top:.6em;margin:0}
+article p:nth-last-child(3){font:bold italic 1.6em Georgia;break-after:avoid}
+article p:nth-last-child(2){font-style:italic;border-top:1px solid #bdb8a8;padding-top:.6em;margin:0}
 dialog{max-height:85dvh;overflow:auto;max-width:min(36rem,94vw);background:#faf6ec;color:inherit;border:1px solid;padding:2em;line-height:1.5}
 dialog::backdrop{background:#20251f88}
 dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
@@ -31,6 +31,10 @@ dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
 .languages a{text-decoration:none;padding:.55em .45em}
 .languages [aria-current]{text-decoration:underline;text-underline-offset:.32em}
 @media(max-width:610px){header{display:grid;grid-template-columns:1fr auto auto;gap:4px}header i{grid-row:2;grid-column:1/-1;max-width:none;font-size:3vmin}nav{font-size:11px}}
+article ol{margin:.35em 0;padding-left:1.55em}
+article li{margin-bottom:.28em;break-inside:avoid}
+article li::marker{font-weight:bold;color:#99361f}
+article .closing{font-weight:bold;color:#943621;margin:.7em 0 0;break-inside:avoid}
 </style>
 <main><header><h1>About me</h1><i lang="en">Strong opinions, loosely held.</i>
 <nav><a href="#impressum">Legal notice</a> <a href="#datenschutz">Privacy</a></nav><div class="languages"><a href="index.html" lang="de" aria-label="Deutsch">DE</a> / <a href="en.html" lang="en" aria-label="English" aria-current="page">EN</a></div></header>
@@ -146,6 +150,27 @@ dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
 <p>A potentially awkward development for human self-esteem.</p>
 <p>Then again, we’ve come to terms with the Earth’s absence from the centre of the universe.</p>
 <p>Most of us, anyway.</p>
+<h2>People I enjoy talking to</h2>
+<p>Some of them have no idea how lucky they are. Others are dead.</p>
+<p>Either way, I usually get to finish a thought without interruption.</p>
+<p><strong>David Deutsch</strong> has strengthened my conviction that there is no inherent limit to the growth of human knowledge. His book <em>The Beginning of Infinity</em> is one of those books whose implications I’m still thinking through long after turning the last page.</p>
+<p><strong>Karl Popper</strong> reminds me that even the most convincing explanation remains provisional. I consider the willingness to subject one’s own convictions to a serious attempt to prove them wrong one of the more demanding forms of intellectual honesty.</p>
+<p><strong>Richard Feynman</strong> embodies the unabashed delight of wanting to understand how things actually work. There’s a considerable difference, after all, between knowing what something is called and understanding what it does.</p>
+<p><strong>Charlie Munger</strong> shaped my appreciation of thinking across disciplines, using mental models and turning questions on their heads. Asking how one might reliably ruin a company is occasionally far more productive than drawing up yet another growth strategy.</p>
+<p><strong>Nassim Nicholas Taleb</strong> sharpened my sense of uncertainty, asymmetric risks and the importance of having a personal stake in the outcome. I’m constitutionally sceptical of people who make decisions and leave everyone else to bear the consequences when things go wrong.</p>
+<p><strong>Naval Ravikant</strong> has given me plenty to think about on the subjects of specific knowledge, ownership, accountability, leverage, compounding and personal freedom. His series <em>How to Get Rich (without getting lucky)</em> strikes me as considerably more philosophical than its title might suggest.</p>
+<p>Incidentally, I don’t agree with any of these six gentlemen on every point.</p>
+<p>I suspect at least two of them would be sorely disappointed if I did.</p>
+<h2>My seven principles</h2>
+<ol>
+<li>I believe the world is, in principle, understandable.</li>
+<li>I consider my present understanding of it fundamentally incomplete.</li>
+<li>I actively look for reasons why I might be wrong.</li>
+<li>I prefer decisions whose consequences I’m prepared to bear myself.</li>
+<li>I look for the greatest possible impact with limited resources.</li>
+<li>I value the long-term effects of knowledge, capital and relationships.</li>
+<li>I consider the freedom to decide how I spend my own time one of the highest forms of wealth.</li>
+</ol>
 <h2>Things I like</h2>
 <p>I like people with convictions and a sense of humour. People with a story to tell because they’ve experienced something, tried something, risked something or thought something through.</p>
 <p>I like precision in language, clever provocations, subtle irony and those rare moments when a single sentence shakes an entire conviction loose.</p>
@@ -171,6 +196,7 @@ dialog form{position:sticky;top:0}dialog button{float:right;cursor:pointer}
 <p>Given the current state of the world, I’m remarkably optimistic about my prospects in that regard.</p>
 <p>Karsten</p>
 <p>P.S. I had some help from an artificial intelligence in writing this piece. By now, it knows an unsettlingly large share of my thoughts. Unfortunately, I’m still responsible for their content.</p>
+<p class="closing">I’m an optimist about what we can know, a sceptic by method, a pragmatist in business and occasionally my own counterexample.</p>
 </article></section></main>
 <dialog id="impressum" aria-labelledby="imp"><form method="dialog"><button>Close</button></form>
 <h2 id="imp">Legal notice</h2>
